@@ -1,4 +1,4 @@
-- *Ardour*
+- **Ardour**
 
  	- [Ardour en Wikipedia](https://es.wikipedia.org/wiki/Ardour)
 	- OS: Multiplataforma
@@ -7,7 +7,7 @@
 
 > Record, Edit, and Mix on Linux, OS X and Windows
 
-- *Audacity*
+- **Audacity**
 
 	- [Audacity en Wikipedia](https://es.wikipedia.org/wiki/Audacity)
 	- OS: Multiplataforma
@@ -16,7 +16,7 @@
 
 > Audacity® is free, open source, cross-platform audio software for multi-track recording and editing
 
-- *LMMS* (Linux MultiMedia Studio)
+- **LMMS** (Linux MultiMedia Studio)
 
 	- [LMMS en Wikipeda](https://es.wikipedia.org/wiki/LMMS)
 	- OS: Multiplataforma
