@@ -6,7 +6,7 @@
 	- Licencia:[GNU GPL v2](https://ardour.org/copying.html)
 
 > Record, Edit, and Mix on Linux, OS X and Windows
-
+---
 - Audacity
 
 	- [Audacity en Wikipedia](https://es.wikipedia.org/wiki/Audacity)
@@ -15,8 +15,8 @@
 	- Licencia: [GNU GPL v2](https://www.audacityteam.org/about/license/)
 
 > Audacity® is free, open source, cross-platform audio software for multi-track recording and editing
-
-- LMMS
+---
+- LMMS (Linux MultiMedia Studio)
 
 	- [LMMS en Wikipeda](https://es.wikipedia.org/wiki/LMMS)
 	- OS: Multiplataforma
